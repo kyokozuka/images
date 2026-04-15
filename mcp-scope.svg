@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 490" width="680" height="490">
+  <defs>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="680" height="490" fill="#f4f6f8" rx="12"/>
+
+  <!-- Title -->
+  <text x="340" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="#2c3e50"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+    MCP スコープの優先順位（上が優先）
+  </text>
+
+  <!-- ===== Local scope ===== -->
+  <rect x="20" y="48" width="640" height="118" rx="10" fill="white" filter="url(#shadow)"/>
+  <rect x="20" y="48" width="8"   height="118" rx="4"  fill="#c0392b"/>
+
+  <rect x="34" y="58" width="72" height="22" rx="11" fill="#c0392b"/>
+  <text x="70" y="74" text-anchor="middle" font-size="11" font-weight="bold" fill="white"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">★ 最高優先</text>
+
+  <text x="116" y="74" font-size="15" font-weight="bold" fill="#c0392b"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">Local スコープ</text>
+
+  <text x="34"  y="102" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">有効範囲</text>
+  <text x="100" y="102" font-size="12" fill="#333" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">現在のプロジェクトのみ（個人管理）</text>
+  <text x="34"  y="121" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">保存先</text>
+  <text x="100" y="121" font-size="12" fill="#333" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">~/.claude.json（プロジェクト別エントリ）</text>
+  <text x="34"  y="140" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">共有 / 追加</text>
+  <text x="100" y="140" font-size="12" fill="#c0392b" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">✗ 不可</text>
+  <text x="145" y="140" font-size="12" fill="#555" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">／  claude mcp add（デフォルト）または --scope local</text>
+
+  <!-- Arrow 1 -->
+  <line x1="340" y1="167" x2="340" y2="184" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <polygon points="334,184 346,184 340,194" fill="#bbb"/>
+  <text x="340" y="180" text-anchor="middle" font-size="10" fill="#aaa"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">同名サーバーがある場合 Local が優先</text>
+
+  <!-- ===== Project scope ===== -->
+  <rect x="20" y="202" width="640" height="118" rx="10" fill="white" filter="url(#shadow)"/>
+  <rect x="20" y="202" width="8"   height="118" rx="4"  fill="#d35400"/>
+
+  <rect x="34" y="212" width="52" height="22" rx="11" fill="#d35400"/>
+  <text x="60"  y="228" text-anchor="middle" font-size="11" font-weight="bold" fill="white"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">中優先</text>
+
+  <text x="96"  y="228" font-size="15" font-weight="bold" fill="#d35400"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">Project スコープ</text>
+
+  <text x="34"  y="256" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">有効範囲</text>
+  <text x="100" y="256" font-size="12" fill="#333" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">そのリポジトリのみ（チームメンバー全員）</text>
+  <text x="34"  y="275" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">保存先</text>
+  <text x="100" y="275" font-size="12" fill="#333" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">.mcp.json（リポジトリルート）</text>
+  <text x="34"  y="294" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">共有 / 追加</text>
+  <text x="100" y="294" font-size="12" fill="#27ae60" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">✓ 可（git 経由）</text>
+  <text x="175" y="294" font-size="12" fill="#555" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">／  claude mcp add --scope project</text>
+
+  <!-- Arrow 2 -->
+  <line x1="340" y1="321" x2="340" y2="338" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <polygon points="334,338 346,338 340,348" fill="#bbb"/>
+  <text x="340" y="334" text-anchor="middle" font-size="10" fill="#aaa"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">同名サーバーがある場合 Project が優先</text>
+
+  <!-- ===== User scope ===== -->
+  <rect x="20" y="356" width="640" height="118" rx="10" fill="white" filter="url(#shadow)"/>
+  <rect x="20" y="356" width="8"   height="118" rx="4"  fill="#1e8449"/>
+
+  <rect x="34" y="366" width="52" height="22" rx="11" fill="#1e8449"/>
+  <text x="60"  y="382" text-anchor="middle" font-size="11" font-weight="bold" fill="white"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">低優先</text>
+
+  <text x="96"  y="382" font-size="15" font-weight="bold" fill="#1e8449"
+        font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">User スコープ</text>
+
+  <text x="34"  y="410" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">有効範囲</text>
+  <text x="100" y="410" font-size="12" fill="#333" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">自分の全プロジェクト（個人管理）</text>
+  <text x="34"  y="429" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">保存先</text>
+  <text x="100" y="429" font-size="12" fill="#333" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">~/.claude.json</text>
+  <text x="34"  y="448" font-size="11" fill="#888" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">共有 / 追加</text>
+  <text x="100" y="448" font-size="12" fill="#c0392b" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">✗ 不可</text>
+  <text x="145" y="448" font-size="12" fill="#555" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">／  claude mcp add --scope user</text>
+</svg>
